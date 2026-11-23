@@ -36,6 +36,10 @@ export const especialidades: Especialidad[] = [
         titulo: "Código MEGA",
         driveId: "1-iUrMJourf1rvQrGAcNcOMMVrD2Hahwc",
       },
+      {
+        titulo: "Arritmias inestables",
+        driveId: "1KiTgOVFA3-7QU9u-FY51ezd1SMXXXgjO",
+      },
     ],
   },
   {

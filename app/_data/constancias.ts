@@ -35,6 +35,12 @@ export const constancias: Constancia[] = [
     titulo: "Código MEGA",
     horas: 2,
   },
+  {
+    id: "cardiologia-5",
+    especialidad: "cardiologia",
+    titulo: "Arritmias inestables",
+    horas: 2,
+  },
 
   // ---- Neumología (2 h c/u) ----
   {
