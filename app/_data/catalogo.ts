@@ -100,6 +100,10 @@ export const especialidades: Especialidad[] = [
         titulo: "Paciente neurocrítico",
         driveId: "1nzwXq_QFOWilqHMrwjcdjHmD5XREPYXX",
       },
+      {
+        titulo: "Sedoanalgesia",
+        driveId: "1jzwH6LOs8uLHlnube6JX8GF7WwJuN6fV",
+      },
     ],
   },
   {

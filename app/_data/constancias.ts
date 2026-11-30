@@ -111,6 +111,12 @@ export const constancias: Constancia[] = [
     titulo: "Paciente neurocrítico",
     horas: 2,
   },
+  {
+    id: "neurologia-7",
+    especialidad: "neurologia",
+    titulo: "Sedoanalgesia",
+    horas: 2,
+  },
 
   // ---- Nefrología (2 h c/u) ----
   {
