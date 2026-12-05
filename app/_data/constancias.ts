@@ -73,6 +73,12 @@ export const constancias: Constancia[] = [
     titulo: "Gasometría arterial: tres primeros pasos",
     horas: 2,
   },
+  {
+    id: "neumologia-6",
+    especialidad: "neumologia",
+    titulo: "Oxigenoterapia",
+    horas: 2,
+  },
 
   // ---- Neurología (2 h c/u) ----
   {

@@ -68,6 +68,10 @@ export const especialidades: Especialidad[] = [
         titulo: "Gasometría arterial: tres primeros pasos",
         driveId: "1e9oL11hNt4v0g5ZKRkSMsSBECO7DzEV-",
       },
+      {
+        titulo: "Oxigenoterapia",
+        driveId: "1bt_WKm3G2zJK6oVBgC6H40yaX2Wkh7gy",
+      },
     ],
   },
   {
