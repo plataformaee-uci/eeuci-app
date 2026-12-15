@@ -136,6 +136,10 @@ export const especialidades: Especialidad[] = [
         titulo: "Cristaloides y albúmina en el paciente crítico",
         driveId: "1_S0aJ9vQf2dMF0RXR0Pco1gEuy476yyg",
       },
+      {
+        titulo: "Uso y manejo de electrolitos",
+        driveId: "1ghYMQyslfT7p1K_3oPsFa-3bKqFbASlL",
+      },
     ],
   },
   {

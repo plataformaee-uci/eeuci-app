@@ -155,6 +155,12 @@ export const constancias: Constancia[] = [
     titulo: "Cristaloides y albúmina en el paciente crítico",
     horas: 2,
   },
+  {
+    id: "nefrologia-6",
+    especialidad: "nefrologia",
+    titulo: "Uso y manejo de electrolitos",
+    horas: 2,
+  },
 
   // ---- Quemados (2 h c/u) ----
   {
