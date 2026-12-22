@@ -180,6 +180,10 @@ export const especialidades: Especialidad[] = [
         titulo: "Score Organ Failure Assessment",
         driveId: "1Rh4Sk12rn1H0f6Z-avpvicadW_DqH7Wp",
       },
+      {
+        titulo: "Quemaduras eléctricas",
+        driveId: "1BdKGKsJ7Dj4T08KD-KPf-4AAsF_2lErQ",
+      },
     ],
   },
   {

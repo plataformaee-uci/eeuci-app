@@ -211,6 +211,12 @@ export const constancias: Constancia[] = [
     titulo: "Score Organ Failure Assessment",
     horas: 2,
   },
+  {
+    id: "quemados-9",
+    especialidad: "quemados",
+    titulo: "Quemaduras eléctricas",
+    horas: 2,
+  },
 
   // ---- Misceláneos (2 h c/u) ----
   {
